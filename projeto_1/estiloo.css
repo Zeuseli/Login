@@ -1,0 +1,126 @@
+/* RESET BÁSICO: margens, padding e box-sizing global */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* BODY: centraliza o conteúdo na tela com imagem de fundo */
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: url("img-form.jpg/img-form.jpg") no-repeat center/cover; /* Imagem de fundo geral */
+}
+
+/* WRAPPER: contêiner principal com efeito de vidro fosco e imagem */
+.wrapper {
+  width: 420px;
+  padding: 30px 40px;
+  background: url("img-form.jpg") no-repeat center/cover; /* Imagem de fundo do formulário */
+  background-color: transparent;
+  border: 2px solid rgba(255, 255, 155, .2);
+  backdrop-filter: blur(15px);
+  border-radius: 8px;
+  position: relative;
+  z-index: 1;
+}
+
+/* TÍTULO DO FORMULÁRIO */
+.wrapper h1 {
+  font-size: 36px;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* INPUT-BOX: campo com ícone dentro */
+.input-box {
+  position: relative;
+  width: 100%;
+  height: 50px;
+  margin: 20px 0;
+}
+
+/* ESTILO DO INPUT */
+.input-box input {
+  width: 100%;
+  height: 100%;
+  padding: 0 45px 0 20px;
+  background: transparent;
+  border: 2px solid rgba(255, 255, 255, .2);
+  border-radius: 40px;
+  color: #fff;
+  font-size: 16px;
+  outline: none;
+}
+
+/* PLACEHOLDER com cor branca */
+.input-box input::placeholder {
+  color: #fff;
+}
+
+/* ÍCONE dentro do campo */
+.input-box i {
+  position: absolute;
+  top: 50%;
+  right: 20px;
+  transform: translateY(-50%);
+  font-size: 20px;
+  color: #fff;
+}
+
+/* CHECKBOX lembrar-me */
+.remember-forgot {
+  margin-bottom: 20px;
+}
+.remember-forgot label {
+  color: #fff;
+  font-size: 14px;
+}
+.remember-forgot input[type="checkbox"] {
+  accent-color: #fff;
+  margin-right: 8px;
+}
+
+/* BOTÃO principal */
+.btn {
+  width: 100%;
+  height: 45px;
+  background: #fff;
+  border: none;
+  border-radius: 40px;
+  box-shadow: 0 0 10px rgba(0,0,0, .1);
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+/* LINK DE CADASTRO */
+.register-link {
+  text-align: center;
+  font-size: 14px;
+}
+.register-link p {
+  color: #fff;
+}
+.register-link p a {
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+}
+.register-link p a:hover {
+  text-decoration: underline;
+}
+
+/* LINK de esquecer senha */
+.remember-forgot a {
+  color: #fff;
+  text-decoration: none;
+}
+.remember-forgot a:hover {
+  text-decoration: underline;
+}
